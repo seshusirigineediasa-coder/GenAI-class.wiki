@@ -55,15 +55,15 @@ Person identified
 
 Use Cases of Deep Learning:
 
-Deep learning is used in facial recognition systems
+* Deep learning is used in facial recognition systems
 
-It is used in voice assistants like Alexa and Google Assistant.
+* It is used in voice assistants like Alexa and Google Assistant.
 
-It is used in language translation and chatbots.
+* It is used in language translation and chatbots.
 
-It plays a key role in self-driving cars.
+* It plays a key role in self-driving cars.
 
-It is widely used in medical image analysis.
+* It is widely used in medical image analysis.
 
 Summary:
 
