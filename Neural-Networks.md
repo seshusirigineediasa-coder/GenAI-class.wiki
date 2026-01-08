@@ -24,6 +24,7 @@ They help detect fraud in banking systems.
 They are used for simple image recognition such as recognizing handwritten digits.
 
 What is Deep Learning?
+
 Deep Learning is a subset of neural networks that uses many hidden layers (deep neural networks).
 Note: All deep learning is neural networks, but not all neural networks are deep learning.
 
