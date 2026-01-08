@@ -18,10 +18,10 @@ Output: Spam or Not Spam
 
 Use Cases of Neural Networks:
 
-Neural networks are used in spam filtering.
-They are used in predicting house prices.
-They help detect fraud in banking systems.
-They are used for simple image recognition such as recognizing handwritten digits.
+* Neural networks are used in spam filtering.
+* They are used in predicting house prices.
+* They help detect fraud in banking systems.
+* They are used for simple image recognition such as recognizing handwritten digits.
 
 What is Deep Learning?
 
@@ -40,13 +40,13 @@ Input: Photo
 
 Deep neural network learns:
 
-Edges
+* Edges
 
-Eyes
+* Eyes
 
-Nose
+* Nose
 
-Full face
+* Full face
 
 Output: 
 Person identified
