@@ -53,3 +53,25 @@ Person identified
 
 "This requires many layers, so it’s deep learning."
 
+Use Cases of Deep Learning:
+
+Deep learning is used in facial recognition systems
+
+It is used in voice assistants like Alexa and Google Assistant.
+
+It is used in language translation and chatbots.
+
+It plays a key role in self-driving cars.
+
+It is widely used in medical image analysis.
+
+Summary:
+
+A neural network is a basic brain-inspired model that learns patterns from data and works well for simpler problems.
+
+Deep learning is an advanced form of neural networks that uses many layers to solve complex problems.
+
+Neural networks are suitable when data and complexity are limited.
+
+Deep learning is preferred when data is large and accuracy is critical.
+
