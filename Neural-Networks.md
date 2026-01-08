@@ -29,6 +29,7 @@ Deep Learning is a subset of neural networks that uses many hidden layers (deep 
 Note: All deep learning is neural networks, but not all neural networks are deep learning.
 
 Why “Deep”?
+
 Uses multiple layers (10, 50, 100+)
 Can learn very complex patterns
 Works well with big data
