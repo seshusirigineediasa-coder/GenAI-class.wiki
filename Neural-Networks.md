@@ -39,10 +39,17 @@ Face Recognition
 Input: Photo
 
 Deep neural network learns:
+
 Edges
+
 Eyes
+
 Nose
+
 Full face
-Output: Person identified
+
+Output: 
+Person identified
+
 "This requires many layers, so it’s deep learning."
 
