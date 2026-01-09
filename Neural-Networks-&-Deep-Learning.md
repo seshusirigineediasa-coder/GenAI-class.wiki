@@ -33,11 +33,11 @@ Note: All deep learning is neural networks, but not all neural networks are deep
 
 ## Why “Deep”?
 
-Uses multiple layers (10, 50, 100+)
+* Uses multiple layers (10, 50, 100+)
 
-Can learn very complex patterns
+* Can learn very complex patterns
 
-Works well with big data
+* Works well with big data
 
 ### Example of Deep Learning:
 
