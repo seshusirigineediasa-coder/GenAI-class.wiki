@@ -53,7 +53,7 @@ Person identified
 
 "This requires many layers, so it’s deep learning."
 
-Use Cases of Deep Learning:
+## Use Cases of Deep Learning:
 
 * Deep learning is used in facial recognition systems
 
