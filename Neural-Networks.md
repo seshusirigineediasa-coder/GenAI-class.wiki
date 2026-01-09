@@ -34,7 +34,8 @@ Uses multiple layers (10, 50, 100+)
 Can learn very complex patterns
 Works well with big data
 
-Example of Deep Learning:
+### Example of Deep Learning:
+
 Face Recognition
 Input: Photo
 
