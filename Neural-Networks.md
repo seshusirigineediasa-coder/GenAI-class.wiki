@@ -12,8 +12,11 @@ Example inputs: numbers, images, text, voice
 ### Example of a Neural Network:
 
 Email Spam Detection-
+
 Input: Email text
+
 Neural network learns patterns like keywords, sender behavior
+
 Output: Spam or Not Spam
 
 ## Use Cases of Neural Networks:
@@ -31,7 +34,9 @@ Note: All deep learning is neural networks, but not all neural networks are deep
 ## Why “Deep”?
 
 Uses multiple layers (10, 50, 100+)
+
 Can learn very complex patterns
+
 Works well with big data
 
 ### Example of Deep Learning:
@@ -49,7 +54,8 @@ Deep neural network learns:
 
 * Full face
 
-Output: 
+Output:
+
 Person identified
 
 "This requires many layers, so it’s deep learning."
@@ -68,11 +74,11 @@ Person identified
 
 ### Summary:
 
-A neural network is a basic brain-inspired model that learns patterns from data and works well for simpler problems.
+* A neural network is a basic brain-inspired model that learns patterns from data and works well for simpler problems.
 
-Deep learning is an advanced form of neural networks that uses many layers to solve complex problems.
+* Deep learning is an advanced form of neural networks that uses many layers to solve complex problems.
 
-Neural networks are suitable when data and complexity are limited.
+* Neural networks are suitable when data and complexity are limited.
 
-Deep learning is preferred when data is large and accuracy is critical.
+* Deep learning is preferred when data is large and accuracy is critical.
 
